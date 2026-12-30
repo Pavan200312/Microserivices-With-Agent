@@ -65,14 +65,14 @@ def create_database_engine(database_url):
 - **API Gateway**: http://localhost:8000
 - **GitHub Service**: http://localhost:8001
 - **AI Service**: http://localhost:8002
-- **PgAdmin**: http://localhost:5050 (admin@admin.com / admin)
+- **PgAdmin**: http://localhost:5050 (use your locally configured credentials)
 - **Ollama**: http://localhost:11434
 
 ### **Database Connection**
 - **Host**: localhost (external database)
 - **Database**: "new DB"
 - **User**: postgres
-- **Password**: 191089193
+- **Password**: Set your database password using your local configuration or a secrets manager; do not commit it.
 - **Port**: 5432
 
 ## 🔧 **What Was Fixed**
